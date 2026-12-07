@@ -1,42 +1,38 @@
-# Hey, I'm Hatim 👋
+# Hello there 👋
 
-> 17-year-old developer from Barcelona who loves coding, even if I'm not the best at it _(recruiters: I'm kidding 😉)_
+```console
+hatim@barcelona:~$ whoami
+hatim · 17 y/o dev · loves coding, even if not the best at it (recruiters: kidding 😉)
 
-<table>
-<tr>
-<td valign="top" width="50%">
+hatim@barcelona:~$ ls ~/skills
+arduino/  web-dev/  adobe-cc/  sysadmin/
 
-### 🧰 Toolbox
-`Arduino` · `Web dev (basics)` · `Adobe CC` · `System maintenance`
+hatim@barcelona:~$ ps aux | grep learning
+python  sql  typescript  next.js
 
-### 🌱 Leveling up
-`Python` · `SQL` · `TypeScript` · `Next.js`
+hatim@barcelona:~$ cat ~/quests.todo
+[ ] Go low-level (Rust, C, C++)
+[ ] Become a Computer Engineer
+[ ] Use tech to help people
 
-### 🎯 Next quests
-Low-level dev (Rust, C, C++) → Computer Engineering → tech that helps people
+hatim@barcelona:~$ neofetch
+OS:    macOS + Fedora Asahi Remix
+Host:  MacBook Pro · M1 Pro 10/16
+Mem:   16 GB RAM · 1 TB SSD
+Lang:  ca · es · en
 
-### 🗣️ Languages
-Català · Español · English
+hatim@barcelona:~$ git log --oneline | head -1
+a1b2c3d Non-profit app for my Treball de Recerca
 
-### 🏫 Experience
-A non-profit app built for my Treball de Recerca (Bachillerato research project)
+hatim@barcelona:~$ ./is_vibecoder.sh
+false  # AI helps, but my public repos are 100% human-written.
+       # Any AI slop gets labeled as such.
 
-</td>
-<td valign="top" width="50%">
+hatim@barcelona:~$ ./activity.sh  # let the data speak for itself
+█
+```
 
-### 🤖 Vibecoder? Nope.
-AI is a great tool and I use it, but all my public repos are human-written. Any AI slop will be labeled as such.
-
-### 💻 Setup
-MacBook Pro (M1 Pro 10/16, 16 GB, 1 TB) running macOS + Fedora Asahi Remix
-
-### 📈 Active days?
-I let the data speak for itself
-
-<img src="https://ghchart.rshah.org/GthbHatim" width="100%" />
-
-<img src="https://raw.githubusercontent.com/GthbHatim/github-stats-transparent/refs/heads/output/generated/overview.svg" width="100%" />
-
-</td>
-</tr>
-</table>
+<p align="center">
+<img src="https://ghchart.rshah.org/GthbHatim" width="49%" />
+<img src="https://raw.githubusercontent.com/GthbHatim/github-stats-transparent/refs/heads/output/generated/overview.svg" width="49%" />
+</p>
