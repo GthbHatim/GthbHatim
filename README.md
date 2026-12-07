@@ -6,38 +6,51 @@
     <td valign="top" width="55%">
 
 ### Who am I?
-I'm Hatim, a 17 yr developer who just loves spending time coding, even tho i'm not the best at it (if u are a recruiter, im just kidding)
+I'm Hatim, a 17-year-old developer who just loves spending time coding, even though I'm not the best at it (if you're a recruiter, I'm just kidding).
 
-### Where you live?
-I live in Barcelona (Spain), so my native languages are Spanish and Catalonian, though i'm also a fully fluent English speaker.
+### Where do I live?
+I live in Barcelona (Spain), so my native languages are Spanish and Catalan, though I'm also fluent in English.
 
-### What you know?
-I have little development and programing experience, but I have worked in/with:
+### What do I know?
+I have limited development and programming experience, but I have worked with:
 * Arduino
-* Web development (Especially with Tailwind)
-* Graphic Design (Adobe Suit)
-* Video / Photo editing (Adobe Suit)
-* Sys maintenance
+* Basic web development
+* Graphic design (Adobe Creative Suite)
+* Video / photo editing (Adobe Creative Suite)
+* System maintenance
 
-AND NOW!!!!!
-* Python (kinda)
-* SQL (Also kinda)
+Currently learning:
+* Python
+* SQL database management
+* TypeScript
+* Other web dev resources (JS/TS, Next.js, etc.)
 
+### Ambitions
+My personal career objectives are:
+* Learning low-level development (Rust, C, C++, etc.)
+* Becoming a Computer Engineer
+* Being helpful to society through my knowledge of coding and computing
 
     </td>
 
     <!-- COLUMNA DERECHA: ESTADÍSTICAS -->
     <td valign="top" width="45%">
 
-### What's ur setup?
-As of the moment I use my precious and beloved Lenovo Thinkpad E14 Gen 2
-* Intel I5 1135G7
-* 16 GB RAM
-* 256 GB SSD
-* Dual-booting both Windows 11 LTSC and Fedora 44
+### Experience in the field?
+At the moment I haven't had any professional coding experience, though I've worked on non-profit projects, such as the app developed for my Bachillerato's Research Project (Treball de Recerca).
+
+### Vibecoder?
+No. I think AI is useful, and I use it while coding, but all my (public) repos are human-written. Any AI slop will be disclosed as such.
+
+### What's my setup?
+At the moment my main computer is a MacBook Pro:
+* M1 Pro 10/16
+* 16GB RAM
+* 1TB SSD
+* macOS and Fedora Asahi Remix
 
 ### Active days?
-I let the data speak for it self lol
+I let the data speak for itself lol
 
 <br/>
 
@@ -46,6 +59,7 @@ I let the data speak for it self lol
 <br/>
 
 ![Stats](https://raw.githubusercontent.com/GthbHatim/github-stats-transparent/refs/heads/output/generated/overview.svg)
+
 
   </tr>
 </table>
