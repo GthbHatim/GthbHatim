@@ -1,65 +1,42 @@
-# Hello there 👋
+# Hey, I'm Hatim 👋
+
+> 17-year-old developer from Barcelona who loves coding, even if I'm not the best at it _(recruiters: I'm kidding 😉)_
 
 <table>
-  <tr>
-    <!-- COLUMNA IZQUIERDA: INFORMACIÓN PERSONAL -->
-    <td valign="top" width="55%">
+<tr>
+<td valign="top" width="50%">
 
-### Who am I?
-I'm Hatim, a 17-year-old developer who just loves spending time coding, even though I'm not the best at it (if you're a recruiter, I'm just kidding).
+### 🧰 Toolbox
+`Arduino` · `Web dev (basics)` · `Adobe CC` · `System maintenance`
 
-### Where do I live?
-I live in Barcelona (Spain), so my native languages are Spanish and Catalan, though I'm also fluent in English.
+### 🌱 Leveling up
+`Python` · `SQL` · `TypeScript` · `Next.js`
 
-### What do I know?
-I have limited development and programming experience, but I have worked with:
-* Arduino
-* Basic web development
-* Graphic design (Adobe Creative Suite)
-* Video / photo editing (Adobe Creative Suite)
-* System maintenance
+### 🎯 Next quests
+Low-level dev (Rust, C, C++) → Computer Engineering → tech that helps people
 
-Currently learning:
-* Python
-* SQL database management
-* TypeScript
-* Other web dev resources (JS/TS, Next.js, etc.)
+### 🗣️ Languages
+Català · Español · English
 
-### Ambitions
-My personal career objectives are:
-* Learning low-level development (Rust, C, C++, etc.)
-* Becoming a Computer Engineer
-* Being helpful to society through my knowledge of coding and computing
+### 🏫 Experience
+A non-profit app built for my Treball de Recerca (Bachillerato research project)
 
-    </td>
+</td>
+<td valign="top" width="50%">
 
-    <!-- COLUMNA DERECHA: ESTADÍSTICAS -->
-    <td valign="top" width="45%">
+### 🤖 Vibecoder? Nope.
+AI is a great tool and I use it, but all my public repos are human-written. Any AI slop will be labeled as such.
 
-### Experience in the field?
-At the moment I haven't had any professional coding experience, though I've worked on non-profit projects, such as the app developed for my Bachillerato's Research Project (Treball de Recerca).
+### 💻 Setup
+MacBook Pro (M1 Pro 10/16, 16 GB, 1 TB) running macOS + Fedora Asahi Remix
 
-### Vibecoder?
-No. I think AI is useful, and I use it while coding, but all my (public) repos are human-written. Any AI slop will be disclosed as such.
+### 📈 Active days?
+I let the data speak for itself
 
-### What's my setup?
-At the moment my main computer is a MacBook Pro:
-* M1 Pro 10/16
-* 16GB RAM
-* 1TB SSD
-* macOS and Fedora Asahi Remix
+<img src="https://ghchart.rshah.org/GthbHatim" width="100%" />
 
-### Active days?
-I let the data speak for itself lol
+<img src="https://raw.githubusercontent.com/GthbHatim/github-stats-transparent/refs/heads/output/generated/overview.svg" width="100%" />
 
-<br/>
-
-![GitHub Contribution Graph](https://ghchart.rshah.org/GthbHatim)
-
-<br/>
-
-![Stats](https://raw.githubusercontent.com/GthbHatim/github-stats-transparent/refs/heads/output/generated/overview.svg)
-
-
-  </tr>
+</td>
+</tr>
 </table>
