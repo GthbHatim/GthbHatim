@@ -27,5 +27,6 @@ a1b2c3d Non-profit app for my Treball de Recerca
 hatim@barcelona:~$ ./is_vibecoder.sh
 false  # AI helps, but my public repos are 100% human-written.
        # Any AI slop gets labeled as such.
-█
+
+hatim@barcelona:~$ █
 ```
